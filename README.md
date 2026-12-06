@@ -5,7 +5,7 @@ A meeting scheduling solution that recommends suitable meeting times based on pa
 
 **Role:** Product Manager / Product Designer · **Type:** Solo Project · **Period:** Jul 2026  
 **Output:** Functional Web Prototype  
-**Live Demo:** [Try the Prototype →](https://tosschallenge-choyoona.netlify.app/)
+**Live Demo:** [Try the Prototype →]([https://tosschallenge-choyoona.netlify.app/](https://meeting-scheduling-prod.netlify.app/))
 
 ---
 
